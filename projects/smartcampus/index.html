@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060810">
+<meta name="robots" content="noindex">
+<title>SmartCampus, Abyadina Irisha</title>
+<meta name="description" content="A web portal for staff and an Android app for students, sharing one live database.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SmartCampus, Abyadina Irisha">
+<meta property="og:description" content="A web portal for staff and an Android app for students, sharing one live database.">
+<meta property="og:url" content="https://airiss2324.github.io/abyadina-irisha/projects/smartcampus/">
+<meta property="og:image" content="https://airiss2324.github.io/abyadina-irisha/share/smartcampus.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A bouquet of flowers drawn in text characters">
+<meta name="twitter:card" content="summary_large_image">
+<script>location.replace('../../#/projects/smartcampus')</script>
+<link rel="stylesheet" href="../../assets/index-q3ZD42ux.css">
+</head>
+<body><div class="static"><p><a href="../../">Abyadina Irisha, all projects</a></p><h1>SmartCampus</h1><p>Group project, mobile technology</p><p>A campus hazard reporting system. Facilities staff post hazards on a web portal and students see them as markers on a live map in an Android app. Java, Google Maps and Firebase.</p><dl><div><dt>Contribution</dt><dd>Group project. This page describes the work of the whole team.</dd></div><div><dt>Outcome</dt><dd>A web portal for staff and an Android app for students, sharing one live database.</dd></div><div><dt>Tools</dt><dd>Java, Android, Google Maps, Firebase Firestore, HTML, JavaScript</dd></div></dl><p>Names and records inside the pictures are samples.</p><figure><img src="../../screens/smartcampus-portal.webp" width="1600" height="1000" alt="The web portal where staff report hazards and publish news" loading="lazy"></figure><figure><img src="../../screens/smartcampus-news.webp" width="780" height="1733" alt="Campus news in the Android app" loading="lazy"></figure><h3>The problem</h3><p>A fallen tree or a flooded car park is known to someone on campus, but not to the student walking towards it. The project used a case study of a large campus where that information arrived too late.</p><h3>How a hazard reaches a student</h3><dl><div><dt>Report</dt><dd>Staff enter the kind of hazard, the place, a description and the position on a web portal.</dd></div><div><dt>Database</dt><dd>The report is saved in Firestore, a cloud database with one collection for hazards and one for news.</dd></div><div><dt>Phone</dt><dd>Every open app receives the change by itself. Nobody has to refresh.</dd></div><div><dt>Map</dt><dd>The hazard appears as a coloured marker. Tapping it shows the details, who reported it and when.</dd></div><div><dt>Resolved</dt><dd>When the problem is fixed, staff mark it as resolved on the portal.</dd></div></dl><h3>Decisions</h3><ul><li>Typing happens on a computer and reading happens on a phone, so each device does what it is good at.</li><li>The colour of a marker shows the kind of hazard, because people look at the map while walking.</li><li>The menu sits at the bottom, within reach of a thumb.</li><li>The database sends changes to the app, instead of the app asking again and again. That saves battery.</li></ul><h3>Challenges and lessons</h3><ul><li>Signal on a large campus is uneven. The app says when it is offline and keeps showing the last hazards it received.</li><li>Only facilities staff can publish, which keeps the map trustworthy.</li></ul><h3>Limits and current status</h3><ul><li>Status: finished as a group project, built for a case study and not used on a real campus.</li><li>The test database has since closed its access, so the live map cannot be shown here. The portal picture uses sample records.</li></ul></div></body>
+</html>

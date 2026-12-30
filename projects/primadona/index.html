@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060810">
+<meta name="robots" content="noindex">
+<title>PrimaDona, Abyadina Irisha</title>
+<meta name="description" content="A working prototype that refuses two bookings for the same hall, date and session.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PrimaDona, Abyadina Irisha">
+<meta property="og:description" content="A working prototype that refuses two bookings for the same hall, date and session.">
+<meta property="og:url" content="https://airiss2324.github.io/abyadina-irisha/projects/primadona/">
+<meta property="og:image" content="https://airiss2324.github.io/abyadina-irisha/share/primadona.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A bouquet of flowers drawn in text characters">
+<meta name="twitter:card" content="summary_large_image">
+<script>location.replace('../../#/projects/primadona')</script>
+<link rel="stylesheet" href="../../assets/index-q3ZD42ux.css">
+</head>
+<body><div class="static"><p><a href="../../">Abyadina Irisha, all projects</a></p><h1>PrimaDona</h1><p>Event Hall Booking System</p><p>Contributed to a web-based booking and scheduling system, system design and database structure.</p><dl><div><dt>Contribution</dt><dd>Contributed to the system design and the database structure, in a group project.</dd></div><div><dt>Outcome</dt><dd>A working prototype that refuses two bookings for the same hall, date and session.</dd></div><div><dt>Tools</dt><dd>PHP 8, MySQL, JavaScript, jQuery, Leaflet maps</dd></div></dl><p>Names and records inside the pictures are samples.</p><figure><img src="../../screens/primadona-halls.webp" width="1600" height="1000" alt="The hall list, with event filters and search" loading="lazy"></figure><figure><img src="../../screens/primadona-events.webp" width="1600" height="1000" alt="Choosing the kind of event" loading="lazy"></figure><figure><img src="../../screens/primadona-booking.webp" width="1600" height="1000" alt="Building a booking package for a hall" loading="lazy"></figure><h3>The problem</h3><p>With manual bookings, one hall can be promised to two customers for the same session. Prices are spread over separate quotations, and customers have no single place to see or change a booking.</p><h3>From an event to a booking</h3><dl><div><dt>Event</dt><dd>The customer picks the kind of event: wedding, engagement, corporate, birthday or gala. Only suitable halls are shown.</dd></div><div><dt>Hall</dt><dd>Halls can be searched and sorted. Each has a map and a calendar of free dates.</dd></div><div><dt>Session</dt><dd>Morning, afternoon, evening or full day. The system refuses a session that clashes with an active booking.</dd></div><div><dt>Package</dt><dd>Extras such as catering and photography are added, and the total updates as they are chosen.</dd></div><div><dt>Invitation</dt><dd>The booking gets a QR invitation that opens a page and gives directions. Payment and reminder emails are demonstrations.</dd></div></dl><h3>How the data is linked</h3><dl><div><dt>Bookings</dt><dd>The centre of the design. Each booking belongs to one member, one hall and one kind of event, and keeps the price as it was on the day of booking.</dd></div><div><dt>Halls and events</dt><dd>One hall suits several kinds of event, and one kind of event suits several halls. A linking table joins them.</dd></div><div><dt>Extras</dt><dd>A booking can hold many extras, and an extra can appear in many bookings. A second linking table joins them.</dd></div><div><dt>Members</dt><dd>One account can make many bookings. Administrators use the same table with a different role.</dd></div></dl><h3>Decisions</h3><ul><li>One shared rule decides whether a session is free. The form, the calendar and the clash check all use it, so they cannot disagree.</li><li>A full day needs an empty day, and it blocks every other session.</li><li>The hall price is copied into the booking, so a later price change does not alter old bookings.</li></ul><h3>How it was checked</h3><ul><li>Each of the three goals has a pass condition. The first is met when a member completes a booking without a clash.</li><li>The system was run on PHP 8.2 and MariaDB 10.4.</li></ul><h3>Limits and current status</h3><ul><li>Status: finished as a group project.</li><li>It runs on one local server. No real payment is taken, and reminder emails are saved to a folder instead of being sent.</li><li>Apart from the contribution above, this page describes the work of the whole team.</li></ul></div></body>
+</html>
